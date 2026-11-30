@@ -15,7 +15,7 @@ public class MergeSort {
                         i++;
                     } else {
                         int t = a[j];
-                        for (int k = j; k > i; k--) a[k] = a[k - 1];
+                        System.arraycopy(a, i, a, i + 1, j - i);
                         a[i] = t;
                         i++;
                         j++;
