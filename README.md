@@ -2,6 +2,8 @@
 
 A minimal HTTP server (JDK only, no dependencies) that sorts a comma-separated list of integers.
 
+**Live demo:** https://sort-server-java.onrender.com/mergesort?ints=3,1,2,6,8,4,7
+
 ## API
 
 ```
